@@ -1,0 +1,40 @@
+---
+id: 242
+title: "Valid Anagram"
+url: https://leetcode.com/problems/valid-anagram/
+difficulty: easy            # easy | medium | hard
+category: arrays-hashing      # NeetCode category slug, e.g. sliding-window
+patterns: [hashmap, counting]   # extra tags, e.g. [hashmap, two-pointers]
+first_solved: 2026-11-26
+status: solved-alone        # solved-alone | solved-with-hint | needed-solution | mastered
+confidence: 2               # 1 shaky · 2 okay · 3 solid
+time_minutes: null
+next_review: 2026-12-03
+reviews: []                 # - { date: YYYY-MM-DD, result: good | struggled }
+---
+
+# 0242. Valid Anagram
+
+**Problem (one line):** Return true if `t` is a rearrangement of the letters in `s`.
+
+## Approach
+
+<!-- Walk through the idea in plain words before the code. -->
+
+## Complexity
+
+- Time: O()
+- Space: O()
+
+## Key Insight
+
+<!-- The one sentence that unlocks this problem. -->
+
+## Mistakes
+
+<!-- What went wrong, where you got stuck, what you'd do differently. -->
+
+## Review Log
+
+| Date | Result | Notes |
+|------|--------|-------|
