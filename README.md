@@ -52,5 +52,6 @@ Coming up next week: 217 Contains Duplicate (~Dec 2), 242 Valid Anagram (~Dec 3)
 
 - [`problems/`](problems/): one folder per problem (`notes.md` + `solution.cpp`)
 - [`patterns/`](patterns/): one page per category: when to use it, core template, gotchas
+- [`reference/`](reference/): cheat sheets, e.g. [C++ containers: when to use what](reference/cpp-containers.md)
 - [`templates/`](templates/): blank templates new problems are created from
 - [`neetcode150.md`](neetcode150.md): the full roadmap checklist

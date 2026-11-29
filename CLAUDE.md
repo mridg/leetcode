@@ -25,6 +25,8 @@ problems/
     solution.cpp
 patterns/
   <category-slug>.md one page per NeetCode category, created on first use
+reference/
+  cpp-containers.md  STL containers: when to use, complexity table, gotchas
 ```
 
 Category slugs (match the NeetCode categories):
