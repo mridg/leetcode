@@ -42,6 +42,24 @@ reviews: []                 # - { date: YYYY-MM-DD, result: good | struggled }
 <!-- After Accepted: reread the constraints / follow-up line, then check the NeetCode video or editorial.
      One or two lines: how the best solution differs from yours, and the idea you missed. -->
 
+## Review Cues
+
+<!-- Concepts to reach for on review, ordered from big idea to C++ details.
+     Read one at a time, and stop once you can see the solution. -->
+
+**The idea**
+1. Comparing each word with every group is O(n²). Ask "*which group does this word belong to?*" instead of "*is it an anagram of that one?*"
+2. That means computing one **key per word**: the same for every anagram, different for anything else. Then a single hash lookup finds the group.
+3. Two ways to build the key: one sorts, the other counts. Which one is O(k) per word?
+
+**C++ things that tripped me up**
+4. `unordered_map` keys need `std::hash`. A `map`, `set`, `vector` or `array` doesn't have one, so turn the key into a `string`.
+5. The key must be **canonical**. `unordered_map` iteration order is unspecified, so don't build a key by looping over one.
+6. A `string` can be used as a plain byte array. Each `char` is a small integer you can `++`. Watch where the counts start.
+7. `vector<int> v(26, 0)` vs `v[26]` vs `{26, 0}`: three different things.
+8. `insert` returns `{iterator, bool}`. How many hash lookups does each word actually need?
+9. Pass strings you only read as `const string&`.
+
 ## Review Log
 
 | Date | Result | Notes |
