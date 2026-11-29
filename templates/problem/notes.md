@@ -26,10 +26,13 @@ reviews: []                 # - { date: YYYY-MM-DD, result: good | struggled }
 - Time: O()
 - Space: O()
 
-<!-- TODO(human): write the reflection prompts for this template.
-     Replace this comment with 2–4 section headings (and a one-line prompt under each)
-     that you'll fill in after every problem. Think: what would future-you need to read
-     in 60 seconds before an interview to re-solve this? -->
+## Key Insight
+
+<!-- The one sentence that unlocks this problem. -->
+
+## Mistakes
+
+<!-- What went wrong, where you got stuck, what you'd do differently. -->
 
 ## Review Log
 

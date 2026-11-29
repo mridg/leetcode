@@ -47,7 +47,12 @@ Typical message: "did LC 3, needed a hint, kept forgetting to shrink the window"
 5. Commit and push (see Git).
 
 Infer missing fields sensibly; ask only if status/confidence can't be inferred.
-Status values: `solved-alone`, `solved-with-hint`, `needed-solution`.
+Status values: `solved-alone`, `solved-with-hint`, `needed-solution`, `mastered`,
+plus `in-progress` (attempted, not yet accepted: no review date, shown as `[~]` in the
+roadmap and not counted as solved).
+
+The user solves on neetcode.io, so function names may differ from LeetCode's
+(e.g. `hasDuplicate` vs `containsDuplicate`). Keep the user's code as-is.
 Confidence: `1` shaky, `2` okay, `3` solid.
 
 ## Review schedule (flexible, not strict)
