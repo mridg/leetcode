@@ -34,6 +34,11 @@ reviews: []                 # - { date: YYYY-MM-DD, result: good | struggled }
 
 <!-- What went wrong, where you got stuck, what you'd do differently. -->
 
+## Optimal vs. Mine
+
+<!-- After Accepted: reread the constraints / follow-up line, then check the NeetCode video or editorial.
+     One or two lines: how the best solution differs from yours, and the idea you missed. -->
+
 ## Review Log
 
 | Date | Result | Notes |

@@ -47,6 +47,12 @@ Typical message: "did LC 3, needed a hint, kept forgetting to shrink the window"
 5. Commit and push (see Git).
 
 Infer missing fields sensibly; ask only if status/confidence can't be inferred.
+
+**Post-Accepted routine.** The user likes finding *a* solution on their own and tends
+to skip checking for the best one. When they share a solution, compare it with the
+problem's stated constraints and the known best complexity, and point out the gap. Give
+hints toward the better idea rather than the answer, unless they ask for it. The user
+records what they learn in the note's "Optimal vs. Mine" section; don't fill it in for them.
 Status values: `solved-alone`, `solved-with-hint`, `needed-solution`, `mastered`,
 plus `in-progress` (attempted, not yet accepted: no review date, shown as `[~]` in the
 roadmap and not counted as solved).
