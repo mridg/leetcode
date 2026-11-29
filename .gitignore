@@ -1,0 +1,8 @@
+.DS_Store
+*.out
+*.o
+a.out
+sol
+*.dSYM/
+.vscode/
+.idea/
