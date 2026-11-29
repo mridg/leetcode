@@ -46,6 +46,8 @@ Typical message: "did LC 3, needed a hint, kept forgetting to shrink the window"
 3. If `patterns/<category>.md` doesn't exist, create it from `templates/pattern.md`.
    Add the problem to its Problems table.
 4. Tick the problem in `neetcode150.md` (if it's on the list) and update README.
+   Problems not on the NeetCode 150: pick the closest category, mark them `⁺` on the
+   pattern page, and list them under README's "Extra" line (not counted toward 150).
 5. Commit and push (see Git).
 
 Infer missing fields sensibly; ask only if status/confidence can't be inferred.
