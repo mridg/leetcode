@@ -10,7 +10,7 @@ reviews, keeps this dashboard current, and commits. Conventions live in [CLAUDE.
 
 | Category | Solved | Total |
 |----------|--------|-------|
-| Arrays & Hashing | 3 | 9 |
+| Arrays & Hashing | 4 | 9 |
 | Two Pointers | 0 | 5 |
 | Sliding Window | 0 | 6 |
 | Stack | 0 | 7 |
@@ -28,22 +28,21 @@ reviews, keeps this dashboard current, and commits. Conventions live in [CLAUDE.
 | Intervals | 0 | 6 |
 | Math & Geometry | 0 | 8 |
 | Bit Manipulation | 1 | 7 |
-| **Overall** | **4** | **150** |
+| **Overall** | **5** | **150** |
 
 **Extra (outside NeetCode 150):** [9. Palindrome Number](problems/0009-palindrome-number/notes.md)
-
-**In progress:** [49. Group Anagrams](problems/0049-group-anagrams/notes.md)
 
 ## Ready for Review
 
 _Nothing ready yet. Reviews are suggestions, not deadlines._
 
-Coming up next week: 217 Contains Duplicate (~Dec 2), 242 Valid Anagram (~Dec 3), 1 Two Sum (~Dec 4), 136 Single Number (~Dec 5), 9 Palindrome Number (~Dec 5).
+Coming up next week: 217 Contains Duplicate (~Dec 2), 242 Valid Anagram (~Dec 3), 1 Two Sum (~Dec 4), 136 Single Number (~Dec 5), 9 Palindrome Number (~Dec 5), 49 Group Anagrams (~Dec 6).
 
 ## Recent Activity
 
 | Date | Event |
 |------|-------|
+| 2026-11-29 | solved [49. Group Anagrams](problems/0049-group-anagrams/notes.md) |
 | 2026-11-28 | solved [9. Palindrome Number](problems/0009-palindrome-number/notes.md) (extra) |
 | 2026-11-28 | solved [136. Single Number](problems/0136-single-number/notes.md) |
 | 2026-11-27 | started [49. Group Anagrams](problems/0049-group-anagrams/notes.md) |

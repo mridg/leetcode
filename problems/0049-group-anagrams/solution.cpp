@@ -13,27 +13,36 @@
 #include <vector>
 using namespace std;
 
-// IN PROGRESS: does not compile yet (work-in-progress attempt, kept as-is)
 using namespace std;
 class Solution {
 public:
+    string vectorer(string s) {
+        string out (26, '0');
+        for (int i = 0; i < s.length(); i++) {
+            out[s[i] - 'a']++;
+        }
+        return out;
+    }
+
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
-        // set of sets
-        std::unordered_set<std::unordered_set<char>> words;
-        std::unordered_map<unordered_set<char>, int> orderer;
-        std::unordered_set<char> letters;
-        std::vector<std::vector<string>> output;
-        for (int i = 0; i < strs.length(); i++) {
-            letters.insert(strs[i]); 
-            auto [wtv, inserted] = words.insert(letters); // insert copies by default
-            if (inserted) {
-                orderer[letters] = output.end()
-                output.insert(output.end(), [strs[i]]);
+        vector<vector<string>> output;
+        unordered_map<string, int> mapper;
+        string uniqued;
+        int index = 0;
+
+        for (int i = 0; i < strs.size(); i++) {
+            uniqued = vectorer(strs[i]);
+            auto [wtv, tf] = mapper.insert({uniqued, 0});
+            if (tf) {
+                output.push_back({strs[i]});
+                mapper[uniqued] = index;
+                index++;
             } else {
-                ouptut[letters].insert(output[letters].end(), strs[i])
+                output[mapper[uniqued]].push_back(strs[i]);
             }
         }
-        return output;
+
+        return output;   
     }
 };
 

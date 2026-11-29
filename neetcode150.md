@@ -3,7 +3,7 @@
 Suggested order: top to bottom (NeetCode's own sequence). `[x]` = solved, `[~]` = in progress, linked to notes.
 Claude ticks these off as you log problems.
 
-## Arrays & Hashing (3/9)
+## Arrays & Hashing (4/9)
 
 _pattern page: `patterns/arrays-hashing.md`_
 
@@ -12,7 +12,7 @@ _pattern page: `patterns/arrays-hashing.md`_
 | [x] | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) · [notes](problems/0217-contains-duplicate/notes.md) | Easy |
 | [x] | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) · [notes](problems/0242-valid-anagram/notes.md) | Easy |
 | [x] | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) · [notes](problems/0001-two-sum/notes.md) | Easy |
-| [~] | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) · [notes](problems/0049-group-anagrams/notes.md) | Medium |
+| [x] | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) · [notes](problems/0049-group-anagrams/notes.md) | Medium |
 | [ ] | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium |
 | [ ] | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium |
 | [ ] | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium |

@@ -4,12 +4,12 @@ title: "Group Anagrams"
 url: https://leetcode.com/problems/group-anagrams/
 difficulty: medium            # easy | medium | hard
 category: arrays-hashing      # NeetCode category slug, e.g. sliding-window
-patterns: []                # extra tags, e.g. [hashmap, two-pointers]
+patterns: [hashmap, counting]   # extra tags, e.g. [hashmap, two-pointers]
 first_solved: 2026-11-27
-status: in-progress        # solved-alone | solved-with-hint | needed-solution | mastered
-confidence: 1               # 1 shaky · 2 okay · 3 solid
+status: solved-with-hint   # solved-alone | solved-with-hint | needed-solution | mastered
+confidence: 2               # 1 shaky · 2 okay · 3 solid
 time_minutes: null
-next_review: null
+next_review: 2026-12-06
 reviews: []                 # - { date: YYYY-MM-DD, result: good | struggled }
 ---
 
@@ -31,6 +31,9 @@ reviews: []                 # - { date: YYYY-MM-DD, result: good | struggled }
 <!-- The one sentence that unlocks this problem. -->
 
 ## Mistakes
+
+- First attempt compared each word against every group with `isAnagram`: "it ran out of time".
+- "i can't create a map of maps? or mix these hashable data types like that right?"
 
 <!-- What went wrong, where you got stuck, what you'd do differently. -->
 
