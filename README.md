@@ -27,8 +27,8 @@ reviews, keeps this dashboard current, and commits. Conventions live in [CLAUDE.
 | Greedy | 0 | 8 |
 | Intervals | 0 | 6 |
 | Math & Geometry | 0 | 8 |
-| Bit Manipulation | 0 | 7 |
-| **Overall** | **3** | **150** |
+| Bit Manipulation | 1 | 7 |
+| **Overall** | **4** | **150** |
 
 **In progress:** [49. Group Anagrams](problems/0049-group-anagrams/notes.md)
 
@@ -36,12 +36,13 @@ reviews, keeps this dashboard current, and commits. Conventions live in [CLAUDE.
 
 _Nothing ready yet. Reviews are suggestions, not deadlines._
 
-Coming up next week: 217 Contains Duplicate (~Dec 2), 242 Valid Anagram (~Dec 3), 1 Two Sum (~Dec 4).
+Coming up next week: 217 Contains Duplicate (~Dec 2), 242 Valid Anagram (~Dec 3), 1 Two Sum (~Dec 4), 136 Single Number (~Dec 5).
 
 ## Recent Activity
 
 | Date | Event |
 |------|-------|
+| 2026-11-28 | solved [136. Single Number](problems/0136-single-number/notes.md) |
 | 2026-11-27 | started [49. Group Anagrams](problems/0049-group-anagrams/notes.md) |
 | 2026-11-27 | solved [1. Two Sum](problems/0001-two-sum/notes.md) |
 | 2026-11-26 | solved [242. Valid Anagram](problems/0242-valid-anagram/notes.md) |

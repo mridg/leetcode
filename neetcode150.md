@@ -265,13 +265,13 @@ _pattern page: `patterns/math-geometry.md`_
 | [ ] | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium |
 | [ ] | 2013 | [Detect Squares](https://leetcode.com/problems/detect-squares/) | Medium |
 
-## Bit Manipulation (0/7)
+## Bit Manipulation (1/7)
 
 _pattern page: `patterns/bit-manipulation.md`_
 
 | Done | # | Problem | Difficulty |
 |------|---|---------|------------|
-| [ ] | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy |
+| [x] | 136 | [Single Number](https://leetcode.com/problems/single-number/) · [notes](problems/0136-single-number/notes.md) | Easy |
 | [ ] | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy |
 | [ ] | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy |
 | [ ] | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy |

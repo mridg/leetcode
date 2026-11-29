@@ -3,6 +3,7 @@
 
 #include <algorithm>
 #include <climits>
+#include <iostream>
 #include <map>
 #include <queue>
 #include <set>
@@ -19,7 +20,6 @@ public:
 };
 
 #ifdef LOCAL
-#include <iostream>
 // Build & run: clang++ -std=c++17 -DLOCAL solution.cpp -o /tmp/sol && /tmp/sol
 int main() {
     Solution s;
