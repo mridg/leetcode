@@ -39,6 +39,11 @@ reviews: []                 # - { date: YYYY-MM-DD, result: good | struggled }
 <!-- After Accepted: reread the constraints / follow-up line, then check the NeetCode video or editorial.
      One or two lines: how the best solution differs from yours, and the idea you missed. -->
 
+## Review Cues
+
+<!-- Concepts to reach for on review: hints only, no code. Ordered from the big idea
+     down to the details; read one at a time and stop once the solution comes back. -->
+
 ## Review Log
 
 | Date | Result | Notes |

@@ -57,6 +57,11 @@ to skip checking for the best one. When they share a solution, compare it with t
 problem's stated constraints and the known best complexity, and point out the gap. Give
 hints toward the better idea rather than the answer, unless they ask for it. The user
 records what they learn in the note's "Optimal vs. Mine" section; don't fill it in for them.
+
+**Review Cues.** Once a problem is accepted, Claude fills the note's "Review Cues" section:
+numbered hints that point at the concepts needed (the big idea first, then language/STL
+details the user tripped on), **never code or the full solution**. Draw them from where the
+user actually got stuck. This is the one reflection section Claude writes.
 Status values: `solved-alone`, `solved-with-hint`, `needed-solution`, `mastered`,
 plus `in-progress` (attempted, not yet accepted: no review date, shown as `[~]` in the
 roadmap and not counted as solved).

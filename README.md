@@ -34,9 +34,16 @@ reviews, keeps this dashboard current, and commits. Conventions live in [CLAUDE.
 
 ## Ready for Review
 
-_Nothing ready yet. Reviews are suggestions, not deadlines._
+_Suggestions, not deadlines. About 3 a day is plenty._
 
-Coming up next week: 217 Contains Duplicate (~Dec 2), 242 Valid Anagram (~Dec 3), 1 Two Sum (~Dec 4), 136 Single Number (~Dec 5), 9 Palindrome Number (~Dec 5), 49 Group Anagrams (~Dec 6).
+| # | Problem | Confidence | Window |
+|---|---------|------------|--------|
+| 217 | [Contains Duplicate](problems/0217-contains-duplicate/notes.md) | 2 | ready now |
+| 242 | [Valid Anagram](problems/0242-valid-anagram/notes.md) | 2 | ready now |
+| 1 | [Two Sum](problems/0001-two-sum/notes.md) | 2 | ready now |
+| 136 | [Single Number](problems/0136-single-number/notes.md) | 2 | ready now |
+| 9 | [Palindrome Number](problems/0009-palindrome-number/notes.md) | 2 | ready now |
+| 49 | [Group Anagrams](problems/0049-group-anagrams/notes.md) | 2 | from ~Dec 6 |
 
 ## Recent Activity
 
