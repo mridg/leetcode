@@ -19,5 +19,6 @@
 | # | Problem | Difficulty | Status | Confidence | Next review |
 |---|---------|------------|--------|------------|-------------|
 | 9 | [Palindrome Number](../problems/0009-palindrome-number/notes.md) ⁺ | Easy | solved-alone | 2 | 2026-12-05 |
+| 13 | [Roman to Integer](../problems/0013-roman-to-integer/notes.md) ⁺ | Easy | solved-alone | 2 | 2026-12-12 |
 
 ⁺ not on the NeetCode 150
